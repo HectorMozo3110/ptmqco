@@ -1,0 +1,89 @@
+# =============================
+# Python caches
+# =============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# =============================
+# Jupyter Notebook
+# =============================
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+
+*.nbconvert.ipynb
+
+# =============================
+# Virtual environments
+# =============================
+venv/
+.env/
+.venv/
+env/
+ENV/
+*.env
+*.venv
+
+# =============================
+# VSCode / IDE config
+# =============================
+.vscode/
+.idea/
+*.code-workspace
+
+# =============================
+# OS junk files
+# =============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =============================
+# Logs and temp files
+# =============================
+*.log
+*.tmp
+*.temp
+
+# =============================
+# Build artifacts
+# =============================
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# =============================
+# Data files 
+# =============================
+*.csv
+*.tsv
+*.dat
+*.hdf5
+*.h5
+*.npz
+*.npy
+
+# =============================
+# Backups
+# =============================
+*~
+*.bak
+*.old
+*.orig
+
+# =============================
+# JupyterLab runtime caches
+# =============================
+.jupyter/
+.jupyter_cache/
+.jupyter_lab_config/
+
+# =============================
+# Python packaging (not used here)
+# =============================
+pip-wheel-metadata/
