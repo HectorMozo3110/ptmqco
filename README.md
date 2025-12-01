@@ -17,7 +17,7 @@ paper. It is not a full simulation framework.
 
 ```
 notebooks/
-    ptmqco_hardware_switch.ipynb
+    hardware_informed_photonic_switch.ipynb
 figures/
 requirements.txt
 README.md
