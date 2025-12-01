@@ -1,0 +1,5 @@
+numpy>=1.22
+matplotlib>=3.7
+qutip>=4.7
+jupyterlab>=4.0
+ipykernel>=6.0
